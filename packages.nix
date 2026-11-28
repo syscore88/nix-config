@@ -24,7 +24,7 @@
     kdePackages.kdenlive
     soundconverter
     mixxx
-    qmmp
+    audacious
     vlc
     ffmpeg
     gst_all_1.gstreamer
