@@ -400,6 +400,10 @@ if [ -n "$MODULES_BACKUP" ]; then
     sudo rm -rf "$MODULES_BACKUP" || true
 fi
 
+if command -v nix-index &>/dev/null; then
+    nix-index || log_quiet "Nie udało się zbudować bazy nix-index." "Failed to build the nix-index database."
+fi
+
 setup_cdemu_context_menu() {
     local bin_dir="$HOME/.local/bin"
     local helper="$bin_dir/cdemu-helper.sh"
